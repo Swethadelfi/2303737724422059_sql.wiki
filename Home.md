@@ -1,0 +1,7 @@
+CREATE TABLE Customer(
+id INT PRIMARY KEY,
+name VARCHAR(200),
+amount DECIMAL(6,2)
+);
+
+
