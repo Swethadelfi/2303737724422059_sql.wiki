@@ -75,4 +75,4 @@ select * from customer where amount<50000 AND orders="airpods";
 14)select * from customer where cname like '__S%';
 ![Screenshot 2024-11-03 232914](https://github.com/user-attachments/assets/70af33cf-2d4f-4bb6-aac1-cab935a4aaa0)
 
-15)
+
