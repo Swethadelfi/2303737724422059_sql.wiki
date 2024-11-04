@@ -11,6 +11,7 @@ WHERE
 2)all
 ![Screenshot 2024-11-04 215135](https://github.com/user-attachments/assets/513e87fb-ec51-4778-9c23-833dd2561d75)
 3)any
-![Screenshot 2024-11-04 215135](https://github.com/user-attachments/assets/81101173-9e13-42ff-ad30-06474cbfc269)
+![Screenshot 2024-11-04 215303](https://github.com/user-attachments/assets/2cac0757-c0dd-4099-a49e-6518b3134376)
+
 4)exit
 ![Screenshot 2024-11-04 215459](https://github.com/user-attachments/assets/5a8ef69b-bfa4-4b34-bc51-4300cdf09c61)
